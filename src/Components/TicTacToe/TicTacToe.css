@@ -1,0 +1,57 @@
+.container {
+  text-align: center;
+}
+
+.title {
+  margin-top: 40px;
+  font-size: 50px;
+  color: white;
+}
+
+.title span {
+  color: aquamarine;
+}
+
+.board {
+  width: 360px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.box {
+  width: 110px;
+  height: 110px;
+  background-color: #1e293b;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box:hover {
+  background-color: #334155;
+}
+
+.box img {
+  width: 60px;
+}
+
+.reset {
+  margin-top: 20px;
+  width: 200px;
+  height: 60px;
+  border-radius: 30px;
+  font-size: 22px;
+  border: none;
+  cursor: pointer;
+  background-color: aquamarine;
+}
+
+.winner {
+  margin-top: 20px;
+  font-size: 28px;
+  color: aquamarine;
+}
