@@ -4,6 +4,8 @@ A simple and interactive Tic Tac Toe game built using React.
 This project demonstrates React fundamentals like components, state management, and event handling.
 
 ---
+# Live Demo
+https://tic-tac-toe-game-app-nine.vercel.app/
 
 ## 🚀 Tech Stack
 - React
